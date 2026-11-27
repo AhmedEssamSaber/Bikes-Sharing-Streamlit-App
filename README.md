@@ -3,14 +3,14 @@
 
 An interactive data analytics dashboard built with **Python and Streamlit** to explore bike-sharing rental patterns, understand user behavior, and investigate how weather and seasonal conditions affect rental demand.
 
-## 🚀 Deployment
+## Deployment
 
 The application is deployed using **Streamlit Community Cloud**.
 
 - **Live Application:** [Add Deployment URL Here](https://acnygaavtkwtbfdpzappaxe.streamlit.app/)
 
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Bikes-Sharing-Streamlit-App/
@@ -38,7 +38,7 @@ Bikes-Sharing-Streamlit-App/
 └── README.md
 ```
 
-## 📂 Dataset
+## Dataset
 
 The project uses the **Bike Sharing Dataset** provided by the UCI Machine Learning Repository.
 
@@ -50,7 +50,7 @@ The project uses the **Bike Sharing Dataset** provided by the UCI Machine Learni
 
 
 
-## 📈 Key Questions Explored
+## Key Questions Explored
 
 1. What are the busiest hours for bike rentals?
 2. How does demand differ between working days and weekends?
@@ -61,12 +61,9 @@ The project uses the **Bike Sharing Dataset** provided by the UCI Machine Learni
 7. How do rental patterns change throughout the week?
 
 
-## 👨‍💻 Author
+## Author
 
 **Ahmed Essam**
 
 - GitHub: [AhmedEssamSaber](https://github.com/AhmedEssamSaber)
 
----
-
-⭐ If you find this project useful, feel free to star the repository!
